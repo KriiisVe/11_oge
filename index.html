@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Графики функций. Задание 11 ОГЭ</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <div class="logo">
+          <div class="logo-icon">f</div>
+          <div class="logo-text">
+            <span>Графики функций </span>
+            <span>Задание 11 · ОГЭ</span>
+          </div>
+        </div>
+        <nav>
+          <a href="#universal">Любой график</a>
+          <a href="#linear">Линейная</a>
+          <a href="#parabola">Парабола</a>
+          <a href="#hyperbola">Гипербола</a>
+          <a href="#sqrt">Корень</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <!-- <section class="hero">
+        <div class="hero-left">
+          <h1><span>Графики функций</span> · задание 11 ОГЭ</h1>
+          <p class="hero-subtitle">
+            Линейная функция, парабола, гипербола и корневая функция. Теория,
+            построение, универсальный тренажёр и задания формата ОГЭ.
+          </p>
+          <div class="hero-badges">
+            <div class="hero-badge">ОГЭ · Задача 11</div>
+            <div class="hero-badge">Функции и графики</div>
+            <div class="hero-badge">Основа: Блок 1 ФИПИ</div>
+          </div>
+          <p class="hero-note">
+            Сначала разбираем каждую функцию по отдельности, затем тренируемся
+            на универсальном графике и заканчиваем прототипами ОГЭ.
+          </p>
+        </div>
+        <div class="hero-right">
+          <h2>Как работать со страницей</h2>
+          <ul class="hero-steps">
+            <li>
+              <span class="step-number">1</span
+              ><span
+                >Выбери тему: линейная, парабола, гипербола или корень. Прочитай
+                теорию и алгоритм построения.</span
+              >
+            </li>
+            <li>
+              <span class="step-number">2</span
+              ><span
+                >В тренажёре измени коэффициенты и построй график. Наблюдай, как
+                меняется наклон, вершина или форма.</span
+              >
+            </li>
+            <li>
+              <span class="step-number">3</span
+              ><span
+                >Перейди в блок «Любой график» и попробуй построить свои
+                функции: y = x² − 2x + 1, y = √(x − 4), y = 3/x, y = |x| и
+                другие.</span
+              >
+            </li>
+            <li>
+              <span class="step-number">4</span
+              ><span
+                >Реши интерактивные задания в стиле ОГЭ (по мотивам Блока 1
+                ФИПИ) и проверь себя.</span
+              >
+            </li>
+          </ul>
+        </div>
+      </section> -->
+      <section id="theory" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Функция</h2>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Теория</span>
+              <div>
+                <div class="card-title">Что такое функция?</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-grid">
+            <div>
+              <div class="block-body">
+                <p>
+                  <strong>Функция</strong> - это правило, по которому каждому
+                  значению аргумента x соответствует ровно одно значение y.
+                </p>
+                <p>Запись:</p>
+                <p style="text-align: center; font-size: 16px; margin: 8px 0">
+                  <strong>y = f(x)</strong>
+                </p>
+                <div class="block-highlight">
+                  x - аргумент,<br />
+                  y - значение функции.
+                </div>
+              </div>
+              <br />
+              <div class="block-title" style="margin-top: 12px">
+                Область определения и область значений
+              </div>
+              <div class="block-body">
+                <ul>
+                  <li>
+                    <strong>Область определения</strong> - все x, при которых
+                    функция имеет смысл.
+                  </li>
+                  <li>
+                    <strong>Область значений</strong> - все возможные значения
+                    y.
+                  </li>
+                </ul>
+                <div class="block-highlight">
+                  Пример: Для функции y = √x область определения - x ≥ 0, потому
+                  что квадратный корень из отрицательного числа извлекать мы не
+                  можем.
+                </div>
+              </div>
+              <br />
+              <div class="block-title" style="margin-top: 12px">
+                Чётность и нечётность
+              </div>
+              <div class="block-body">
+                <p>
+                  <strong>Четная функция:</strong> f(−x) = f(x)<br />График
+                  симметричен относительно оси Oy.
+                </p>
+                <p>
+                  <strong>Нечетная функция:</strong> f(−x) = −f(x)<br />График
+                  симметричен относительно начала координат.
+                </p>
+                <div class="block-highlight">
+                  Примеры:<br />
+                  y = x² - четная <br />
+                  y = x³ - нечетная<br />
+                  y = x + 1 - ни четная и ни нечетная
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="block-title">Другие важные свойства:</div>
+              <div class="block-body">
+                <p>
+                  <strong>Возрастание и убывание</strong> - то, как себя ведет
+                  функция при увеличении x (читаем слева направо):
+                </p>
+                <ul>
+                  <li>функция возрастает, если y увеличивается вместе с x;</li>
+                  <li>функция убывает, если y уменьшается при росте x.</li>
+                </ul>
+
+                <p>
+                  <strong>Непрерывность</strong> - график можно нарисовать, не
+                  отрывая руку.
+                </p>
+                <br />
+                <div class="block-title" style="margin-top: 12px">
+                  Как найти значение функции
+                </div>
+                <div class="block-body">
+                  <p>
+                    Если дана формула y = f(x), то значение функции при x = a
+                    записывается как f(a).
+                  </p>
+                  <div class="block-highlight">
+                    <strong>Пример</strong>: f(2) - это значение функции при x =
+                    2
+                  </div>
+                </div>
+                <div class="notebook-buttons">
+                  <button id="open-notebook" class="draw-btn">
+                    <img
+                      alt="notebook"
+                      src="./images/notebook.png"
+                      class="notebook-icon"
+                    />
+                    Открыть тетрадку
+                  </button>
+                  <button
+                    id="close-notebook"
+                    class="draw-btn"
+                    style="display: none"
+                  >
+                    <img
+                      alt="notebook"
+                      src="./images/cancel.png"
+                      class="notebook-icon"
+                    />
+                    Закрыть тетрадку
+                  </button>
+                </div>
+                <div id="notebook-wrapper" style="display: none">
+                  <div class="draw-block">
+                    <div>
+                      <div class="draw-tools">
+                        <label style="display: none">
+                          <input
+                            id="draw-size"
+                            type="range"
+                            min="1"
+                            max="10"
+                            value="2"
+                          />
+                        </label>
+                        <div style="display: flex; gap: 5px">
+                          <button class="draw-btn" data-tool="pencil">
+                            ✏️
+                          </button>
+
+                          <button class="draw-btn" data-tool="line">➖</button>
+                        </div>
+                        <div>
+                          <button
+                            class="draw-color"
+                            data-color="#2a1c17"
+                            style="background: #2a1c17"
+                          ></button>
+                          <button
+                            class="draw-color"
+                            data-color="#ffaa00"
+                            style="background: #ffaa00"
+                          ></button>
+                          <button
+                            class="draw-color"
+                            data-color="#8c00ff"
+                            style="background: #8c00ff"
+                          ></button>
+                        </div>
+
+                        <button class="draw-btn clear">Очистить</button>
+                      </div>
+                    </div>
+
+                    <canvas id="draw-canvas" width="500" height="500"></canvas>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="universal" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Любой график</h2>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">График по формуле</span>
+              <div>
+                <div class="card-title">Введи формулу функции y = f(x)</div>
+                <div class="card-subtitle">
+                  Используй кнопки ниже: степени, корень, модуль, дроби
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="block-title">Формула и клавиатура</div>
+              <div class="block-body">
+                <div class="formula-input-row">
+                  <span class="formula-input-label">y =</span>
+                  <input
+                    id="formula-input"
+                    class="formula-input"
+                    type="text"
+                    value="x² - 2x + 1"
+                  />
+                </div>
+                <div class="keypad" id="formula-keypad">
+                  <button type="button" class="keypad-button">0</button
+                  ><button type="button" class="keypad-button">1</button>
+                  <button type="button" class="keypad-button">2</button>
+                  <button type="button" class="keypad-button">3</button>
+                  <button type="button" class="keypad-button">4</button>
+                  <button type="button" class="keypad-button">5</button>
+                  <button type="button" class="keypad-button">6</button>
+                  <button type="button" class="keypad-button">7</button>
+                  <button type="button" class="keypad-button">8</button>
+                  <button type="button" class="keypad-button">9</button>
+                  <button type="button" class="keypad-button">+</button>
+                  <button type="button" class="keypad-button">−</button>
+                  <button type="button" class="keypad-button">·</button>
+                  <button type="button" class="keypad-button">/</button>
+                  <button type="button" class="keypad-button">(</button>
+                  <button type="button" class="keypad-button">)</button>
+                  <button type="button" class="keypad-button">x</button>
+                  <button
+                    type="button"
+                    class="keypad-button keypad-button-wide"
+                    data-insert="|x|"
+                  >
+                    |x|
+                  </button>
+                  <button
+                    type="button"
+                    class="keypad-button keypad-button-wide"
+                    data-insert="√("
+                  >
+                    √
+                  </button>
+                  <button
+                    type="button"
+                    class="keypad-button keypad-button-wide"
+                    data-insert="x²"
+                  >
+                    x²
+                  </button>
+                  <button
+                    type="button"
+                    class="keypad-button keypad-button-wide"
+                    data-insert="x³"
+                  >
+                    x³
+                  </button>
+                  <button
+                    type="button"
+                    class="keypad-button keypad-button-wide"
+                    data-insert="1/x"
+                  >
+                    1/x
+                  </button>
+
+                  <button
+                    type="button"
+                    class="keypad-button keypad-button-wide"
+                    id="formula-clear"
+                  >
+                    Стереть
+                  </button>
+                </div>
+                <div class="inputs" style="display: none">
+                  <div class="input-group">
+                    <label for="formula-xmax">Диапазон x (|x| ≤)</label>
+                    <input
+                      id="formula-xmax"
+                      type="number"
+                      step="1"
+                      value="10"
+                    />
+                  </div>
+                </div>
+                <div class="button-row">
+                  <button id="formula-draw">Построить график</button>
+                  <button
+                    class="button-secondary"
+                    id="formula-reset"
+                    style="display: none"
+                  >
+                    Сбросить на y = x² − 2x + 1
+                  </button>
+                </div>
+                <div
+                  id="formula-error"
+                  class="graph-error"
+                  style="display: none"
+                ></div>
+              </div>
+            </div>
+            <div>
+              <canvas id="formula-canvas" width="420" height="420"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="linear" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Линейная функция</h2>
+          <p class="section-tagline">График — прямая: y = kx + b</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Теория</span>
+              <div>
+                <div class="card-title">Основные свойства линейной функции</div>
+                <!-- <div class="card-subtitle">Как k и b влияют на график</div> -->
+              </div>
+            </div>
+            <div class="chips">
+              <span class="chip">y = kx + b</span>
+              <span class="chip">наклон · k</span>
+              <span class="chip">сдвиг · b</span>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="block-title">Определение</div>
+              <div class="block-body">
+                <p>
+                  Линейная функция имеет вид <strong>y = kx + b</strong>, где k
+                  и b - числа, x - переменная.
+                </p>
+                <ul>
+                  <li>k - угловой коэффициент (отвечает за наклон прямой).</li>
+                  <li>
+                    b - свободный член (y-координата точки пересечения с осью
+                    Oy).
+                  </li>
+                </ul>
+                <div class="block-highlight">
+                  Если k &gt; 0, функция возрастает. Если k &lt; 0, функция
+                  убывает. Если k = 0, график — горизонтальная прямая y = b.
+                </div>
+              </div>
+              <div class="examples">
+                <strong>Примеры:</strong>
+                <div class="examples-row">
+                  <span class="examples-pill">y = 2x + 1</span>
+                  <span class="examples-pill">y = −3x + 4</span>
+                  <span class="examples-pill">y = 0,5x − 2</span>
+                  <span class="examples-pill">y = −5</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="block-title">Как построить y = kx + b</div>
+              <div class="block-body">
+                <ol style="font-size: 13px; padding-left: 16px">
+                  <li>
+                    Найди точку пересечения с осью Oy: x = 0 → y = b. Получаем
+                    точку (0; b).
+                  </li>
+                  <li>
+                    Выбери ещё одно значение x (например, x = 1 или x = 2) и
+                    вычисли y по формуле.
+                  </li>
+                  <li>Отметь две точки на координатной плоскости.</li>
+                  <li>Проведи через них прямую во все стороны.</li>
+                </ol>
+                <div class="block-highlight">
+                  Двух точек для построения прямой достаточно.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Тренажёр</span>
+              <div>
+                <div class="card-title">Построение графика y = kx + b</div>
+                <div class="card-subtitle">
+                  Меняй k и b и наблюдай, как меняется прямая
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="block-title">Выбери коэффициенты</div>
+              <div class="block-body">
+                <div class="inputs">
+                  <div class="input-group">
+                    <label for="linear-k">k (наклон)</label>
+                    <input id="linear-k" type="number" step="0.5" value="1" />
+                  </div>
+                  <div class="input-group">
+                    <label for="linear-b">b (сдвиг по Oy)</label>
+                    <input id="linear-b" type="number" step="1" value="0" />
+                  </div>
+                  <div class="input-group" style="display: none">
+                    <label for="linear-xmax">Диапазон x (|x| ≤)</label>
+                    <input id="linear-xmax" type="number" step="1" value="10" />
+                  </div>
+                </div>
+                <div class="button-row">
+                  <button id="linear-draw">Построить прямую</button>
+                  <button class="button-secondary" id="linear-reset">
+                    Сбросить на y = x
+                  </button>
+                  <span class="button-small-text"
+                    >Смотри, как меняется наклон и точка пересечения с Oy.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div>
+              <canvas id="linear-canvas" width="420" height="420"></canvas>
+              <p class="graph-note">
+                Синим цветом показан график функции, серым — координатные оси и
+                сетка.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Практика</span>
+              <div>
+                <div class="card-title">
+                  Тренировочные задания по линейной функции
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="section-small-title">Упражнения</div>
+              <ul class="practice-list">
+                <li>
+                  1. Построй график функции y = 2x − 3. Укажи координаты точки
+                  пересечения графика с осью Oy.
+                </li>
+                <li>
+                  2. Построй график функции y = −0,5x + 4. Является ли функция
+                  возрастающей или убывающей?
+                </li>
+                <li>
+                  3. По графику функции y = kx + b известно, что точка (2; 5)
+                  принадлежит графику. Найди k, если b = 1.
+                </li>
+                <li>
+                  4. Найди точку пересечения графиков y = x + 1 и y = −2x + 4.
+                </li>
+                <li>
+                  5. Составь уравнение прямой, проходящей через точки (0; −1) и
+                  (3; 5).
+                </li>
+              </ul>
+            </div>
+            <div>
+              <ul class="practice-list">
+                <li>
+                  6. На рисунке изображён график линейной функции у = f (x).
+                  <br />
+                  Какие из следующих утверждений о данной функции верны?
+                  <br />1) Функция убывает на числовой оси. <br />2) х = -3 -
+                  корень уравнения f (x) = 0. <br />3) Наибольшее значение
+                  функции равно 3.
+                </li>
+              </ul>
+              <img
+                src="./images/linear.png"
+                alt="linear"
+                style="width: 250px"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="parabola" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Парабола</h2>
+          <p class="section-tagline">
+            График квадратичной функции: y = ax² + bx + c
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Теория</span>
+              <div>
+                <div class="card-title">Квадратичная функция и её график</div>
+              </div>
+            </div>
+            <div class="chips">
+              <span class="chip">y = ax² + bx + c</span>
+              <span class="chip">a задаёт направление ветвей</span>
+              <span class="chip">b используется для x₀</span>
+              <span class="chip">c - точка пересечения с осью y</span>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="block-title">Вид функции</div>
+              <div class="block-body">
+                <p>
+                  Квадратичная функция имеет вид
+                  <strong>y = ax² + bx + c</strong>, где a ≠ 0.
+                </p>
+                <ul>
+                  <li>Если a &gt; 0, ветви параболы направлены вверх.</li>
+                  <li>Если a &lt; 0, ветви направлены вниз.</li>
+                </ul>
+                <p>График обладает осью симметрии и вершиной.</p>
+                <div class="block-highlight">
+                  <p>Ось симметрии: x = −b / (2a).</p>
+                  <p>Вершина: (x₀; y₀), где x₀ = −b / (2a), y₀ = f(x₀).</p>
+                </div>
+              </div>
+              <div class="examples">
+                <strong>Примеры:</strong>
+                <div class="examples-row">
+                  <span class="examples-pill">y = x²</span>
+                  <span class="examples-pill">y = x² − 4</span>
+                  <span class="examples-pill">y = −2x² + 3</span>
+                  <span class="examples-pill">y = (x − 1)² + 2</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="block-title">Как построить параболу</div>
+              <div class="block-body">
+                <ol style="font-size: 13px; padding-left: 16px">
+                  <li>Найди вершину: x₀ = −b / (2a), затем y₀ = f(x₀).</li>
+                  <li>Выбери несколько значений x справа от x₀, посчитай y.</li>
+                  <li>Отрази точки относительно оси симметрии слева от x₀.</li>
+                  <li>
+                    Соедини точки плавной линией, учитывая направление ветвей.
+                  </li>
+                </ol>
+                <div class="block-highlight">
+                  <p>
+                    Если D > 0, то парабола пересекает ось Ох в двух точках.
+                  </p>
+                  <p>
+                    Если D = 0, то парабола пересекает ось Ох в одной точке -
+                    вершине.
+                  </p>
+                  <p>Если D < 0, то парабола не пересекает ось Ох.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Тренажёр</span>
+              <div>
+                <div class="card-title">
+                  Построение графика y = ax² + bx + c
+                </div>
+                <div class="card-subtitle">
+                  Меняй коэффициенты и наблюдай форму параболы
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="block-title">Настрой параметры</div>
+              <div class="block-body">
+                <div class="inputs">
+                  <div class="input-group">
+                    <label for="parabola-a">a (форма, вверх/вниз)</label>
+                    <input id="parabola-a" type="number" step="0.5" value="1" />
+                  </div>
+                  <div class="input-group">
+                    <label for="parabola-b">b</label>
+                    <input id="parabola-b" type="number" step="0.5" value="0" />
+                  </div>
+                  <div class="input-group">
+                    <label for="parabola-c">c (сдвиг по Oy)</label>
+                    <input id="parabola-c" type="number" step="1" value="0" />
+                  </div>
+                  <div class="input-group" style="display: none">
+                    <label for="parabola-xmax">Диапазон x (|x| ≤)</label>
+                    <input
+                      id="parabola-xmax"
+                      type="number"
+                      step="1"
+                      value="10"
+                    />
+                  </div>
+                </div>
+                <div class="button-row">
+                  <button id="parabola-draw">Построить параболу</button>
+                  <button class="button-secondary" id="parabola-reset">
+                    Сбросить на y = x²
+                  </button>
+                  <span class="button-small-text"
+                    >Обрати внимание на вершину и ось симметрии.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div>
+              <canvas id="parabola-canvas" width="420" height="420"></canvas>
+              <p class="graph-note">
+                Изучи, как меняется парабола при разных a, b и c.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Практика</span>
+              <div>
+                <div class="card-title">Тренировочные задания по параболе</div>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="section-small-title">Упражнения</div>
+              <ul class="practice-list">
+                <li>
+                  1. Построй график функции y = x² − 4. Найди координаты
+                  вершины.
+                </li>
+                <li>
+                  2. Построй график функции y = −x² + 2. Определи, при каких x
+                  функция положительна.
+                </li>
+                <li>
+                  3. Сравни значения функции y = x² в точках x = −2 и x = 3. В
+                  какой точке значение больше?
+                </li>
+                <li>
+                  4. Вершина параболы y = ax² + bx + c имеет координаты (1; −4).
+                  Подбери возможные коэффициенты a, b, c.
+                </li>
+                <li>
+                  5. Составь уравнение параболы вида y = ax², если её график
+                  проходит через точку (2; 8).
+                </li>
+              </ul>
+            </div>
+            <div>
+              <ul class="practice-list">
+                <li>
+                  6. На рисунке изображён график линейной функции у = f (x).
+                  <br />
+                  Какие из следующих утверждений о данной функции верны? <br />
+                  1) Функция возрастает на отрезке [4; 5]. <br />
+                  2) f (1) < f(2). <br />3) Для любого х выполнено f (x) > —6.
+                </li>
+              </ul>
+              <img
+                src="./images/parabola.png"
+                alt="linear"
+                style="width: 250px"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="hyperbola" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Гипербола</h2>
+          <p class="section-tagline">
+            Функция обратной пропорциональности: y = k / x
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Теория</span>
+              <div>
+                <div class="card-title">
+                  Функция обратной пропорциональности
+                </div>
+                <div class="card-subtitle">Четверти, ветви и асимптоты</div>
+              </div>
+            </div>
+            <div class="chips">
+              <span class="chip">y = k / x</span>
+              <span class="chip">x ≠ 0</span>
+              <span class="chip">две ветви</span>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="block-title">Основные свойства</div>
+              <div class="block-body">
+                <p>
+                  Функция вида <strong>y = k / x</strong> называется обратной
+                  пропорциональностью.
+                </p>
+                <ul>
+                  <li>Область определения: все x, кроме 0.</li>
+                  <li>График состоит из двух ветвей.</li>
+                  <li>Оси координат являются асимптотами графика.</li>
+                </ul>
+                <div class="block-highlight">
+                  Если k &gt; 0, ветви в I и III четвертях. Если k &lt; 0, ветви
+                  во II и IV четвертях.
+                </div>
+              </div>
+              <div class="examples">
+                <strong>Примеры:</strong>
+                <div class="examples-row">
+                  <span class="examples-pill">y = 4 / x</span>
+                  <span class="examples-pill">y = −3 / x</span>
+                  <span class="examples-pill">y = 1 / x</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="block-title">Как построить гиперболу</div>
+              <div class="block-body">
+                <ol style="font-size: 13px; padding-left: 16px">
+                  <li>
+                    Выбери несколько значений x &gt; 0 (например, 1, 2, 4),
+                    вычисли y.
+                  </li>
+                  <li>
+                    Возьми несколько отрицательных x (−1, −2, −4), вычисли y.
+                  </li>
+                  <li>Отметь точки и соедини плавной кривой.</li>
+                  <li>
+                    Помни, что график не пересекает оси координат, а лишь
+                    «подкрадывается» к ним.
+                  </li>
+                </ol>
+                <div class="block-highlight">
+                  В ОГЭ важно понимать, как знак k влияет на положение ветвей и
+                  как меняется y при росте |x|.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Тренажёр</span>
+              <div>
+                <div class="card-title">Построение графика y = k / x</div>
+                <div class="card-subtitle">
+                  Измени k и наблюдай расположение ветвей
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="block-title">Настрой параметр k</div>
+              <div class="block-body">
+                <div class="inputs">
+                  <div class="input-group">
+                    <label for="hyperbola-k">k</label>
+                    <input id="hyperbola-k" type="number" step="1" value="4" />
+                  </div>
+                  <div class="input-group" style="display: none">
+                    <label for="hyperbola-xmax">Диапазон x (|x| ≤)</label>
+                    <input
+                      id="hyperbola-xmax"
+                      type="number"
+                      step="1"
+                      value="10"
+                    />
+                  </div>
+                </div>
+                <div class="button-row">
+                  <button id="hyperbola-draw">Построить гиперболу</button>
+                  <button class="button-secondary" id="hyperbola-reset">
+                    Сбросить на y = 4 / x
+                  </button>
+                  <span class="button-small-text"
+                    >Следи за четвертями, в которых лежит график.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div>
+              <canvas id="hyperbola-canvas" width="420" height="420"></canvas>
+              <p class="graph-note">
+                График никогда не пересекает оси координат.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Практика</span>
+              <div>
+                <div class="card-title">Тренировочные задания по гиперболе</div>
+                <div class="card-subtitle">
+                  Чтение графика и сравнительный анализ
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="section-small-title">Упражнения</div>
+              <ul class="practice-list">
+                <li>
+                  1. Построй график функции y = 6 / x. В каких четвертях
+                  расположены ветви?
+                </li>
+
+                <li>
+                  2. По графику функции y = k / x известно, что точка (2; 3)
+                  лежит на графике. Найди k.
+                </li>
+                <li>
+                  3. Сравни значения функции y = 4 / x в точках x = 1 и x = 4. В
+                  какой точке значение больше?
+                </li>
+                <li>
+                  4. Найди x, при котором значение функции y = −8 / x равно −2.
+                </li>
+              </ul>
+            </div>
+            <!-- <div>
+              <div class="section-small-title">Что важно для ОГЭ</div>
+              <div class="block-body">
+                <p>В заданиях 11 по гиперболе часто нужно:</p>
+                <ul>
+                  <li>определять знак функции при разных x;</li>
+                  <li>сравнивать значения функции в двух точках;</li>
+                  <li>читать по графику значение y при заданном x;</li>
+                  <li>понимать, где расположены ветви графика.</li>
+                </ul>
+                <p class="practice-note">
+                  Обрати внимание: при увеличении |x| значение |y| уменьшается.
+                </p>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </section>
+
+      <section id="sqrt" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Функция y = √x</h2>
+          <p class="section-tagline">Степенная функция вида y = √x</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Теория</span>
+              <div>
+                <div class="card-title">Базовый график: y = √x</div>
+                <div class="card-subtitle">
+                  Область определения и форма графика
+                </div>
+              </div>
+            </div>
+            <div class="chips">
+              <span class="chip">y = √x</span>
+              <span class="chip">x ≥ 0</span>
+              <span class="chip">монотонный рост</span>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="block-title">Свойства функции</div>
+              <div class="block-body">
+                <p>Функция y = √x определена только при x ≥ 0.</p>
+                <ul>
+                  <li>
+                    График начинается в точке (0; 0) и идёт вправо и вверх.
+                  </li>
+                  <li>Функция возрастает: чем больше x, тем больше y.</li>
+                  <li>Удобные точки: x = 0, 1, 2, 3, 4 и т.д.</li>
+                </ul>
+                <div class="block-highlight">
+                  Преобразования вида y = a√(x − m) + n сдвигают и растягивают
+                  базовый график, но форма остаётся корневой.
+                </div>
+              </div>
+              <div class="examples">
+                <strong>Примеры:</strong>
+                <div class="examples-row">
+                  <span class="examples-pill">y = √x</span>
+                  <span class="examples-pill">y = √(x − 4)</span>
+                  <span class="examples-pill">y = 2√x</span>
+                  <span class="examples-pill">y = √x + 1</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="block-title">
+                Как построить y = √x и преобразования
+              </div>
+              <div class="block-body">
+                <ol style="font-size: 13px; padding-left: 16px">
+                  <li>
+                    Для y = √x вычисли точки: (0; 0), (1; 1), (4; 2), (9; 3),
+                    (16; 4).
+                  </li>
+                  <li>Отметь точки и соедини плавной кривой.</li>
+                  <li>Для y = √(x − m) график сдвигается вправо на m.</li>
+                  <li>Для y = √x + n график сдвигается вверх на n.</li>
+                  <li>
+                    Коэффициент a растягивает/сжимает график по вертикали.
+                  </li>
+                </ol>
+                <div class="block-highlight">
+                  В задачах ОГЭ чаще всего встречаются простые сдвиги базового
+                  графика y = √x без усложнений.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Тренажёр</span>
+              <div>
+                <div class="card-title">
+                  Построение графика y = a√(x − m) + n
+                </div>
+                <div class="card-subtitle">
+                  Сдвиги и растяжения корневого графика
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="block-title">Настрой параметры</div>
+              <div class="block-body">
+                <div class="inputs">
+                  <div class="input-group">
+                    <label for="sqrt-a">a (растяжение)</label>
+                    <input id="sqrt-a" type="number" step="0.5" value="1" />
+                  </div>
+                  <div class="input-group">
+                    <label for="sqrt-m">m (сдвиг по x)</label>
+                    <input id="sqrt-m" type="number" step="1" value="0" />
+                  </div>
+                  <div class="input-group">
+                    <label for="sqrt-n">n (сдвиг по y)</label>
+                    <input id="sqrt-n" type="number" step="1" value="0" />
+                  </div>
+                  <div class="input-group" style="display: none">
+                    <label for="sqrt-xmax">Макс. x (до)</label>
+                    <input id="sqrt-xmax" type="number" step="1" value="16" />
+                  </div>
+                </div>
+                <div class="button-row">
+                  <button id="sqrt-draw">Построить график</button>
+                  <button class="button-secondary" id="sqrt-reset">
+                    Сбросить на y = √x
+                  </button>
+                  <span class="button-small-text"
+                    >Следи за начальной точкой и формой графика.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div>
+              <canvas id="sqrt-canvas" width="420" height="420"></canvas>
+              <p class="graph-note">
+                При x &lt; m график не существует: подкоренное выражение
+                отрицательно.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="card">
+          <div class="card-header">
+            <div class="card-header-main">
+              <span class="badge">Практика</span>
+              <div>
+                <div class="card-title">
+                  Тренировочные задания по корневой функции
+                </div>
+                <div class="card-subtitle">Чтение графика и сдвигов</div>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <div>
+              <div class="section-small-title">Упражнения</div>
+              <ul class="practice-list">
+                <li>
+                  1. Построй график функции y = √x. Укажи область определения.
+                </li>
+                <li>
+                  2. Построй график функции y = √(x − 4). Как изменилась
+                  начальная точка по сравнению с y = √x?
+                </li>
+                <li>
+                  3. По графику функции y = √x найди значение y при x = 9.
+                </li>
+                <li>
+                  4. Найди все x, для которых √x принимает значения от 2 до 3.
+                </li>
+                <li>
+                  5. Как изменится график, если к функции y = √x прибавить 2: y
+                  = √x + 2?
+                </li>
+              </ul>
+            </div>
+            <div>
+              <div class="section-small-title">Связь с заданием 11 ОГЭ</div>
+              <div class="block-body">
+                <p>По графику корневой функции нужно уметь:</p>
+                <ul>
+                  <li>определять, при каких x функция определена;</li>
+                  <li>читать примерные значения по клеткам;</li>
+                  <li>сравнивать значения в разных точках;</li>
+                  <li>узнавать базовый график y = √x и его сдвиги.</li>
+                </ul>
+                <p class="practice-note">
+                  Важно помнить: под квадратным корнем не может стоять
+                  отрицательное число.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div> -->
+      </section>
+
+      <!-- <section id="oge" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Задания из ОГЭ</h2>
+          <p class="section-tagline">Блок 1 ФИПИ · интерактивные прототипы</p>
+        </div>
+        <div class="oge-block">
+          <div class="oge-header">
+            <h3>Тренажёр по мотивам Блока 1 ФИПИ</h3>
+            <span class="oge-label">ОГЭ 2026 · графики функций</span>
+          </div>
+          <div class="oge-body">
+            <p>
+              Ниже представлены задания, повторяющие идеи Блока 1 ФИПИ по
+              графикам функций: соответствие формул и графиков, знаки
+              коэффициентов, свойства графиков линейной, квадратичной, гиперболы
+              и корневой функции.
+            </p>
+
+            <div class="oge-questions">
+              <div class="oge-question" data-correct="B">
+                <div class="oge-q-title">
+                  Задание 1. Линейная функция и знаки коэффициентов
+                </div>
+                <p class="oge-q-text">
+                  На рисунке (представь график) показана возрастающая прямая,
+                  пересекающая ось Oy выше начала координат (в точке с
+                  положительным y). Какому набору знаков коэффициентов k и b в
+                  формуле y = kx + b соответствует такой график?
+                </p>
+                <div class="oge-q-options">
+                  <button type="button" class="oge-q-option" data-value="A">
+                    A) k &lt; 0, b &lt; 0
+                  </button>
+                  <button type="button" class="oge-q-option" data-value="B">
+                    B) k &gt; 0, b &gt; 0
+                  </button>
+                  <button type="button" class="oge-q-option" data-value="C">
+                    C) k &lt; 0, b &gt; 0
+                  </button>
+                </div>
+                <div class="oge-q-result"></div>
+                <button type="button" class="oge-q-solution-toggle">
+                  Показать решение
+                </button>
+                <div class="oge-q-solution">
+                  Прямая возрастает, значит k &gt; 0. Точка пересечения с осью
+                  Oy лежит выше начала координат, значит b &gt; 0. Подходит
+                  вариант B.
+                </div>
+              </div>
+
+              <div class="oge-question" data-correct="C">
+                <div class="oge-q-title">Задание 2. Парабола и вершина</div>
+                <p class="oge-q-text">
+                  График квадратичной функции имеет ветви, направленные вверх, и
+                  пересекает ось Oy ниже оси Ox. Какому набору знаков
+                  коэффициентов a и c в формуле y = ax² + bx + c соответствует
+                  такая ситуация?
+                </p>
+                <div class="oge-q-options">
+                  <button type="button" class="oge-q-option" data-value="A">
+                    A) a &lt; 0, c &gt; 0
+                  </button>
+                  <button type="button" class="oge-q-option" data-value="B">
+                    B) a &lt; 0, c &lt; 0
+                  </button>
+                  <button type="button" class="oge-q-option" data-value="C">
+                    C) a &gt; 0, c &lt; 0
+                  </button>
+                </div>
+                <div class="oge-q-result"></div>
+                <button type="button" class="oge-q-solution-toggle">
+                  Показать решение
+                </button>
+                <div class="oge-q-solution">
+                  Ветви вверх ⇒ a &gt; 0. Пересечение с осью Oy ниже оси Ox ⇒ c
+                  &lt; 0. Значит правильный вариант C.
+                </div>
+              </div>
+
+              <div class="oge-question" data-correct="A">
+                <div class="oge-q-title">
+                  Задание 3. Гипербола и знак коэффициента
+                </div>
+                <p class="oge-q-text">
+                  График функции вида y = k/x расположен в II и IV координатных
+                  четвертях. Какой знак имеет коэффициент k?
+                </p>
+                <div class="oge-q-options">
+                  <button type="button" class="oge-q-option" data-value="A">
+                    A) k &lt; 0
+                  </button>
+                  <button type="button" class="oge-q-option" data-value="B">
+                    B) k &gt; 0
+                  </button>
+                  <button type="button" class="oge-q-option" data-value="C">
+                    C) k = 0
+                  </button>
+                </div>
+                <div class="oge-q-result"></div>
+                <button type="button" class="oge-q-solution-toggle">
+                  Показать решение
+                </button>
+                <div class="oge-q-solution">
+                  При k &lt; 0 ветви гиперболы лежат во II и IV четвертях.
+                  Поэтому k отрицательно, правильный ответ A.
+                </div>
+              </div>
+
+              <div class="oge-question" data-correct="C">
+                <div class="oge-q-title">Задание 4. Корневая функция</div>
+                <p class="oge-q-text">
+                  На графике корневой функции начальная точка имеет координаты
+                  (4; 2), график идёт вправо и немного вверх. Какой из вариантов
+                  может описывать такую функцию?
+                </p>
+                <div class="oge-q-options">
+                  <button type="button" class="oge-q-option" data-value="A">
+                    A) y = √x − 4
+                  </button>
+                  <button type="button" class="oge-q-option" data-value="B">
+                    B) y = √(x + 4) + 2
+                  </button>
+                  <button type="button" class="oge-q-option" data-value="C">
+                    C) y = √(x − 4) + 2
+                  </button>
+                </div>
+                <div class="oge-q-result"></div>
+                <button type="button" class="oge-q-solution-toggle">
+                  Показать решение
+                </button>
+                <div class="oge-q-solution">
+                  Для функции вида y = √(x − m) + n начальная точка имеет
+                  координаты (m; n). Здесь (4; 2), значит m = 4, n = 2. Подходит
+                  вариант C.
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 12px; color: #9ca3af; margin-top: 10px">
+              Задания составлены по мотивам Блока 1 ФИПИ (ОГЭ 2026, графики
+              функций) и помогают натренировать типичные идеи, проверяемые в
+              задании 11.
+            </p>
+          </div>
+        </div>
+      </section> -->
+    </main>
+
+    <footer>
+      <span>Графики функций · Задание 11 ОГЭ.</span> Теория, тренажёры и
+      интерактивные задания для занятий с репетитором.
+    </footer>
+
+    <script src="script.min.js"></script>
+  </body>
+</html>
